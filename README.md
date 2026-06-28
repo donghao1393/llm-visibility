@@ -33,3 +33,20 @@ See [roadmap.md](roadmap.md).
 ## Status
 
 Preprint. First authored June 28, 2026. Seeking research intern / PhD opportunities in LLM agent safety, digital twin, and human-AI interaction.
+
+## Citation
+
+If you reference this work, please cite:
+
+**BibTeX**:
+```bibtex
+@unpublished{hao2026visibility,
+  title={Visibility as the First Line of Defense: Reframing {LLM} Agent Safety Through Input Quality},
+  author={Hao, Dong},
+  year={2026},
+  note={Preprint. Available at \url{https://github.com/donghao1393/llm-visibility}}
+}
+```
+
+**Plain text**:
+> D. Hao. "Visibility as the First Line of Defense: Reframing LLM Agent Safety Through Input Quality." Preprint, June 2026. https://github.com/donghao1393/llm-visibility
