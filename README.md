@@ -1,0 +1,35 @@
+# LLM Visibility: A Research Framework for Input-First Agent Safety
+
+**Author**: Dong Hao
+
+## Overview
+
+This repository explores **visibility** (能见度) as a first-order safety mechanism for LLM-based agent systems. The central thesis: input quality should be the primary defense against unsafe AI behavior, and output auditing — the dominant paradigm today — should be downgraded to a secondary safety net.
+
+## Papers
+
+| # | Title | Status |
+|---|-------|--------|
+| 1 | *Visibility as the First Line of Defense: Reframing LLM Agent Safety Through Input Quality* | Preprint, June 2026 |
+| 2 | *Measuring Visibility: A Quantitative Framework* | Planned |
+| 3 | *Visibility-Driven Guardrails: An Empirical Study* | Planned |
+
+## Key Concepts
+
+- **Visibility** (能见度): the measurable degree to which an LLM's input provides a structured, provenance-tracked view of the problem domain
+- **Audit recursion**: the infinite loop created when LLMs audit other LLMs' outputs
+- **Narrow-bandwidth argument**: LLMs lack the high-dimensional input redundancy of tabular ML models — making GIGO disproportionately severe
+- **Accountability by visibility**: whoever needs the LLM's output is responsible for ensuring it can see enough
+
+## Related Work
+
+- **Capstone**: [Tatty](https://github.com/donghao1393/tatty) — a six-layer multi-agent personal assistant demonstrating visibility-based guardrails in practice
+- **Original thinking doc**: [llm-as-interlocutor.md](https://github.com/donghao1393/tatty) — the philosophical foundation for the visibility framework
+
+## Roadmap
+
+See [roadmap.md](roadmap.md).
+
+## Status
+
+Preprint. First authored June 28, 2026. Seeking research intern / PhD opportunities in LLM agent safety, digital twin, and human-AI interaction.
