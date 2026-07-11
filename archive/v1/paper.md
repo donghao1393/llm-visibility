@@ -1,6 +1,6 @@
 # Visibility as the First Line of Defense: Reframing LLM Agent Safety Through Input Quality
 
-**Author**: Dong Hao
+**Author**: Dong Hao <donghao1393@gmail.com>
 
 **Status**: Preprint — First authored June 28, 2026
 

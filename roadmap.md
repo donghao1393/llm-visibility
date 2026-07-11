@@ -14,7 +14,7 @@
 ## Paper 2: Quantitative Framework (Planned)
 **Title**: *Measuring Visibility: A Quantitative Framework for LLM Input Quality*
 
-**Contribution**: Operationalizes visibility metrics. Validates correlation between visibility scores and output reliability through controlled experiments. Develops automated visibility scoring tool.
+**Contribution**: Operationalizes visibility metrics. Validates the Deflection Dynamics Hypothesis (Proposition 2) through controlled experiments: that output reliability is inversely proportional to context length and directly proportional to constraint density. Experiments will vary F (constraint count) and m (token length) across fixed tasks, measuring output accuracy and hallucination rate to confirm the $V=F/m$ relationship. Develops automated visibility scoring tool.
 
 **Prerequisites**: 
 - Experimental infrastructure for controlled prompt variation
